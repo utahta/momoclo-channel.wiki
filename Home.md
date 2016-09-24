@@ -1,3 +1,3 @@
 # momoclo-channel Wiki
 
-[[LINE BOT について|LINE BOT]]
+[LINE BOT](https://utahta.github.io/momoclo-channel/linebot/)
