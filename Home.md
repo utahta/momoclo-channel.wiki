@@ -1,3 +1,3 @@
 # momoclo-channel Wiki
 
-[LINE BOT](https://utahta.github.io/momoclo-channel/linebot/)
+[LINE BOT ヘルプ](http://momoclo-channel.appspot.com/linebot/help)
